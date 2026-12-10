@@ -1,4 +1,4 @@
-# 👋 Hi there, I'm a Software Developer & Astronomy Enthusiast 🚀
+#  Hi there, I'm a Software Developer & Astronomy Enthusiast 
 
 
 
@@ -10,7 +10,7 @@
 
 
 
-*  **Second-year student** at **Ulster University**
+*  **Finak-year student** at **Ulster University**
 *  Passionate about **Software Development**
 *  Deep interest in **Astronomy & Space Science**
 *  Currently studying **Data Structures & Algorithms (DSA)**
